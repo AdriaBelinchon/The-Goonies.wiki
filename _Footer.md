@@ -1,13 +1,13 @@
-# Index
+# **Index**
 
-1. Welcome page
+### 1. Welcome page
 
-2. General analysis
+### 2. General analysis
 
-3. Design
+### 3. Design
 
-4. UI
+### 4. UI
 
-5. Audio
+### 5. Audio
 
-6. Art
+### 6. Art
