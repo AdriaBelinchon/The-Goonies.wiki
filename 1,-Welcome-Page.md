@@ -5,3 +5,14 @@
 ![download](https://github.com/AdriaBelinchon/The-Goonies/assets/159762692/80afa7ae-0fb2-40f6-bcfb-54bc11c06315)
 
 
+## **Index**
+
+### General analysis
+
+### Design
+
+### UI
+
+### Audio
+
+### Art
