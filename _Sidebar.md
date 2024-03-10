@@ -1,4 +1,4 @@
-# [1. Welcome page](github.com/AdriaBelinchon/The-Goonies/wiki/1.-Welcome-Page)
+# [1. Welcome page](https://github.com/AdriaBelinchon/The-Goonies/wiki/1.-Welcome-Page)
 
 # [2. General Analysis](https://github.com/AdriaBelinchon/The-Goonies/wiki/2.-General-analysis)
 
